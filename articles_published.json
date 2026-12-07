@@ -42192,5 +42192,84 @@
     "affiliates": [
       "gemini"
     ]
+  },
+  {
+    "slug": "index-funds-explained-2026-12-07-081655",
+    "slug_base": "index-funds-explained",
+    "title": "Index Funds: The Investment Even Warren Buffett Recommends",
+    "tag": "Investing",
+    "emoji": "\ud83d\udcca",
+    "bg": "#eff6ff",
+    "desc": "Index funds explained from scratch \u2014 what they are, why they outperform most active investors, and how to buy your first one today.",
+    "date": "2026-12-07",
+    "sections": [
+      {
+        "h": "What Is an Index Fund?",
+        "body": "An index fund holds stocks that mirror a market index \u2014 most commonly the S&P 500 (500 largest US companies).\n\nInstead of picking individual stocks, you buy tiny pieces of all 500 companies at once. When the market goes up, your fund goes up.\n\nThe S&P 500 has returned an average of ~10.5% annually since 1957."
+      },
+      {
+        "h": "Why They Beat Most Active Investors",
+        "body": "The S&P 500 SPIVA report: 91% of large-cap active funds underperformed the S&P 500 over 20 years.\n\nReasons: fees eat returns, markets are highly efficient, and past performance doesn't predict future results. Index funds don't try to beat the market \u2014 they are the market."
+      },
+      {
+        "h": "The Best Index Funds to Start With",
+        "body": "Start simple:\n\u2022 **US exposure:** VOO or VTI\n\u2022 **Global exposure:** VT, or 60% VTI + 40% VXUS\n\u2022 **One fund forever:** VT\n\nDon't overthink it. Pick one, automate monthly purchases, and check prices less often. That's the entire strategy."
+      }
+    ],
+    "affiliates": [
+      "robinhood"
+    ]
+  },
+  {
+    "slug": "bitcoin-lightning-network-explained-2026-12-07-081655",
+    "slug_base": "bitcoin-lightning-network-explained",
+    "title": "What Is the Bitcoin Lightning Network? A Simple Explanation",
+    "tag": "Crypto",
+    "emoji": "\u26a1",
+    "bg": "#fefce8",
+    "desc": "The Bitcoin Lightning Network explained simply \u2014 what it is, how it makes Bitcoin instant and free, and why Strike is built on it.",
+    "date": "2026-12-07",
+    "sections": [
+      {
+        "h": "Bitcoin's Speed Problem",
+        "body": "Bitcoin is great as a store of value but has a limitation: the main blockchain processes only ~7 transactions per second. Visa handles 24,000 per second.\n\nBitcoin transactions can take 10+ minutes and cost $5\u2013$50 in fees during busy periods \u2014 terrible for everyday payments. The Lightning Network solves this."
+      },
+      {
+        "h": "How Lightning Works",
+        "body": "Lightning creates 'payment channels' between users \u2014 like running a tab at a bar, settling multiple transactions at once.\n\nInside a Lightning channel: transactions are **instant and nearly free**. Only opening and closing a channel touches the main blockchain.\n\nResult: thousands of transactions per second, fees under $0.01, settlement in milliseconds."
+      },
+      {
+        "h": "Strike: Lightning Made Simple",
+        "body": "Strike is one of the most popular Lightning Network apps in the US. It lets you buy Bitcoin instantly with near-zero fees, and send Bitcoin to anyone for fractions of a cent.\n\nStrike's standout offer for new users: your **first $500 of Bitcoin is completely fee-free**. No catch."
+      }
+    ],
+    "affiliates": [
+      "strike",
+      "coinbase"
+    ]
+  },
+  {
+    "slug": "finance-news-roundup-2026-12-07-081655",
+    "slug_base": "finance-news-roundup",
+    "title": "Finance News Roundup: What Happened This Week (2026-12-07)",
+    "tag": "News",
+    "emoji": "\ud83d\udcf0",
+    "bg": "#f0f9ff",
+    "desc": "The latest finance and crypto news for December 07, 2026 \u2014 markets, investing updates, and what it means for your money.",
+    "date": "2026-12-07",
+    "sections": [
+      {
+        "h": "Top Finance & Market Stories",
+        "body": "**Wall Street is no longer going to sleep. What does that mean for global investors?**\nThe battle for global capital is not confined to traditional market hours anymore, as U.S. stock exchanges extend trading to reach investors across time zones. <a href=\"https://www.cnbc.com/2026/12/07/nasdaq-nyse-arca-23-5-trading-impact.html\" target=\"_blank\" rel=\"noopener noreferrer\">Read more \u2192</a>\n\n**U.S. stock exchanges begin 23/5 trading, moving ever closer to continuous equity market**\nNasdaq and NYSE Arca start 23/5 trading Sunday at 9 p.m. ET, adding overnight exchange sessions as competition for liquidity grows. <a href=\"https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html\" target=\"_blank\" rel=\"noopener noreferrer\">Read more \u2192</a>\n\n**Bitcoin rebounds past $48,000 as AI labs calm encryption panic, but choppy trading ahead**\nAnalysts say the cryptocurrency is primed for a short-term relief rally after plunging to its most oversold levels on record last week. <a href=\"https://www.cnbc.com/2026/12/07/bitcoin-rebounds-ai-encryption.html\" target=\"_blank\" rel=\"noopener noreferrer\">Read more \u2192</a>\n\n**China has the world\u2019s highest carbon emissions. It\u2019s also the world's biggest exporter of green technology \u2014 by miles**\nChina\u2019s vast carbon emissions and its enormous push into green technology paint a complex picture. <a href=\"https://www.cnbc.com/2026/12/05/china-clean-tech-exports-carbon-emissions.html\" target=\"_blank\" rel=\"noopener noreferrer\">Read more \u2192</a>"
+      },
+      {
+        "h": "Crypto & Digital Assets",
+        "body": "**BN254 explained: What Ethereum\u2019s warning means for crypto**\nDozens of crypto protocols, networks and developer tools currently or previously relied on BN254 in some way. <a href=\"https://cointelegraph.com/news/bn254-explained-what-ethereums-warning-means-for-crypto?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound\" target=\"_blank\" rel=\"noopener noreferrer\">Read more \u2192</a>\n\n**NSA mulls restrictions on AI-powered cryptography research: Reuters**\nGoogle, OpenAI and Anthropic have reportedly already paused certain cryptography research at the request of the US National Security Agency. <a href=\"https://cointelegraph.com/news/nsa-mulls-restrictions-on-ai-powered-cryptography-research-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound\" target=\"_blank\" rel=\"noopener noreferrer\">Read more \u2192</a>\n\n**Cryptography behind Tornado Cash can \u2018no longer be trusted,\u2019 EF says**\nCryptographers have however questioned the assumptions behind the Ethereum Foundation\u2019s latest security warning. <a href=\"https://cointelegraph.com/news/cryptography-behind-tornado-cash-can-no-longer-be-trusted-ef-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound\" target=\"_blank\" rel=\"noopener noreferrer\">Read more \u2192</a>"
+      }
+    ],
+    "affiliates": [
+      "gemini_card",
+      "coinbase"
+    ]
   }
 ]
