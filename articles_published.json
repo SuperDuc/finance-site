@@ -42774,5 +42774,84 @@
     "affiliates": [
       "robinhood"
     ]
+  },
+  {
+    "slug": "roth-ira-beginners-guide-2026-12-10-081732",
+    "slug_base": "roth-ira-beginners-guide",
+    "title": "Why You Should Open a Roth IRA Before Any Other Investment Account",
+    "tag": "Investing",
+    "emoji": "\ud83c\udfdb\ufe0f",
+    "bg": "#eff6ff",
+    "desc": "A complete beginner's guide to Roth IRAs \u2014 what they are, why they're powerful, 2026 contribution limits, and how to open one in minutes.",
+    "date": "2026-12-10",
+    "sections": [
+      {
+        "h": "What Is a Roth IRA?",
+        "body": "IRA = Individual Retirement Account. The 'Roth' version has a unique tax structure: pay taxes now, never pay taxes again on the growth.\n\nFor most people under 40, the Roth IRA is the single best investment account available \u2014 better than a regular brokerage account because of tax-free compounding."
+      },
+      {
+        "h": "2026 Contribution Limits",
+        "body": "2026 Roth IRA limits:\n\u2022 Under 50: **$7,000/year**\n\u2022 50 and older: **$8,000/year** (catch-up contribution)\n\nPhase-out starts at $146,000 MAGI for single filers. You must have earned income at least equal to your contribution."
+      },
+      {
+        "h": "How to Open One",
+        "body": "Opening a Roth IRA takes 10 minutes:\n\n1. Choose a brokerage (Fidelity, Vanguard, or Robinhood)\n2. Click 'Open a Roth IRA'\n3. Fill in your personal info\n4. Fund via bank transfer\n5. Invest in a target-date fund or index ETF\n\nRobinhood offers a 3% IRA contribution match for Gold members \u2014 a compelling offer."
+      }
+    ],
+    "affiliates": [
+      "robinhood"
+    ]
+  },
+  {
+    "slug": "bitcoin-lightning-network-explained-2026-12-10-081732",
+    "slug_base": "bitcoin-lightning-network-explained",
+    "title": "Lightning Network Explained: Why Bitcoin Payments Are Now Instant",
+    "tag": "Crypto",
+    "emoji": "\u26a1",
+    "bg": "#fefce8",
+    "desc": "The Bitcoin Lightning Network explained simply \u2014 what it is, how it makes Bitcoin instant and free, and why Strike is built on it.",
+    "date": "2026-12-10",
+    "sections": [
+      {
+        "h": "Bitcoin's Speed Problem",
+        "body": "Bitcoin's blockchain is intentionally slow and secure. Every transaction is permanently recorded on a distributed ledger verified by thousands of nodes worldwide. This security comes with a cost: speed and fees.\n\nFor buying coffee or sending $5, waiting 10 minutes and paying $20 doesn't work. Lightning is Bitcoin's answer."
+      },
+      {
+        "h": "How Lightning Works",
+        "body": "Lightning creates 'payment channels' between users \u2014 like running a tab at a bar, settling multiple transactions at once.\n\nInside a Lightning channel: transactions are **instant and nearly free**. Only opening and closing a channel touches the main blockchain.\n\nResult: thousands of transactions per second, fees under $0.01, settlement in milliseconds."
+      },
+      {
+        "h": "Strike: Lightning Made Simple",
+        "body": "Strike is one of the most popular Lightning Network apps in the US. It lets you buy Bitcoin instantly with near-zero fees, and send Bitcoin to anyone for fractions of a cent.\n\nStrike's standout offer for new users: your **first $500 of Bitcoin is completely fee-free**. No catch."
+      }
+    ],
+    "affiliates": [
+      "strike",
+      "coinbase"
+    ]
+  },
+  {
+    "slug": "finance-news-roundup-2026-12-10-081732",
+    "slug_base": "finance-news-roundup",
+    "title": "Finance News Roundup: What Happened This Week (2026-12-10)",
+    "tag": "News",
+    "emoji": "\ud83d\udcf0",
+    "bg": "#f0f9ff",
+    "desc": "The latest finance and crypto news for December 10, 2026 \u2014 markets, investing updates, and what it means for your money.",
+    "date": "2026-12-10",
+    "sections": [
+      {
+        "h": "Top Finance & Market Stories",
+        "body": "**Nipah virus kills five in India, puts nearly 700 in quarantine \u2014 what makes it so deadly?**\nNipah, which partly inspired the fictional \"MEV-1\" virus in the 2011 Hollywood film \"Contagion,\" is among the most dangerous pathogens circulating in the wild. <a href=\"https://www.cnbc.com/2026/12/10/nipah-virus-india-death-quarantine.html\" target=\"_blank\" rel=\"noopener noreferrer\">Read more \u2192</a>\n\n**Chinese AI models lose ground as U.S. rivals dominate on performance, overcome cost gap**\nAs of Thursday, no Chinese AI model made the top 10 list on rankings from Artificial Analysis, which runs an industry intelligence benchmark. <a href=\"https://www.cnbc.com/2026/12/10/china-us-ai-race-costs.html\" target=\"_blank\" rel=\"noopener noreferrer\">Read more \u2192</a>\n\n**U.S. cannot bring troops back home as Iran must not have a nuclear weapon, Trump says**\nTrump said \"the Democrats are demanding that we bring home the troops, and quit. But we can't do that because Iran can never have a Nuclear Weapon, and they won't!\" <a href=\"https://www.cnbc.com/2026/12/10/us-iran-war-trump-hormuz.html\" target=\"_blank\" rel=\"noopener noreferrer\">Read more \u2192</a>\n\n**Gold is heading for its worst year since 2013 with market looking for a bottom**\nGold is heading for its worst annual performance in over a decade, but market watchers say the precious metal's bruising sell-off may be nearing its limits. <a href=\"https://www.cnbc.com/2026/12/10/gold-price-outlook-2027.html\" target=\"_blank\" rel=\"noopener noreferrer\">Read more \u2192</a>"
+      },
+      {
+        "h": "Crypto & Digital Assets",
+        "body": "**Here\u2019s what happened in crypto today**\nNeed to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation. <a href=\"https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound\" target=\"_blank\" rel=\"noopener noreferrer\">Read more \u2192</a>\n\n**Hong Kong passes crypto tax break, courting funds and family offices**\nThe legislation comes as Hong Kong\u2019s single-family office sector has grown 25% in two years to an estimated 3,384 firms. <a href=\"https://cointelegraph.com/news/hong-kong-passes-crypto-tax-break-courting-funds-and-family-offices?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound\" target=\"_blank\" rel=\"noopener noreferrer\">Read more \u2192</a>\n\n**Anthropic\u2019s elliptic curve attack could cost \u2018hundreds of millions to billions\u2019**\nCryptographer Nadim Kobeissi said the estimated cost would put such an attack beyond the reach of ordinary attackers but within the reach of nation-states. <a href=\"https://cointelegraph.com/news/anthropics-elliptic-curve-attack-could-cost-hundreds-of-millions-to-billions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound\" target=\"_blank\" rel=\"noopener noreferrer\">Read more \u2192</a>"
+      }
+    ],
+    "affiliates": [
+      "robinhood",
+      "gemini"
+    ]
   }
 ]
