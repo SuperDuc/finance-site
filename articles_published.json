@@ -43158,5 +43158,88 @@
     "affiliates": [
       "robinhood"
     ]
+  },
+  {
+    "slug": "emergency-fund-guide-2026-12-12-081502",
+    "slug_base": "emergency-fund-guide",
+    "title": "Building an Emergency Fund: How Much, Where, and How Fast",
+    "tag": "Saving",
+    "emoji": "\ud83d\udee1\ufe0f",
+    "bg": "#f0fdf4",
+    "desc": "How much to save in your emergency fund, where to keep it, and the fastest way to build one \u2014 even on a tight budget.",
+    "date": "2026-12-12",
+    "sections": [
+      {
+        "h": "How Much Do You Actually Need?",
+        "body": "The classic advice is 3\u20136 months of expenses. But the right amount depends on your situation:\n\n\u2022 **Stable job, dual income:** 3 months is enough\n\u2022 **Single income or variable income:** 6 months minimum\n\u2022 **Self-employed or freelance:** 9\u201312 months recommended\n\nThe goal: be able to pay your bills for that many months if all income stopped tomorrow."
+      },
+      {
+        "h": "Where to Keep It",
+        "body": "Never keep your emergency fund in stocks or crypto. The whole point is that it's there when you need it \u2014 markets can be down 40% exactly when you lose your job.\n\nKeep it in a HYSA: FDIC insured, earns 4\u20135% APY (vs 0.01% at big banks), and you can access it in 24 hours."
+      },
+      {
+        "h": "How to Build It Fast",
+        "body": "Break it into milestones:\n\n**Month 1\u20132:** Save $500 \u2014 covers most minor emergencies\n**Month 3\u20134:** Reach $1,000 \u2014 covers car repairs, medical bills\n**Month 5+:** Continue until you hit 3 months of expenses\n\nTreat your emergency fund contribution like a bill. Set up an automatic transfer on payday before you can spend the money."
+      }
+    ],
+    "affiliates": [
+      "robinhood"
+    ]
+  },
+  {
+    "slug": "gemini-vs-coinbase-2026-2026-12-12-081502",
+    "slug_base": "gemini-vs-coinbase-2026",
+    "title": "Coinbase vs Gemini: The Honest Comparison",
+    "tag": "Crypto",
+    "emoji": "\u2696\ufe0f",
+    "bg": "#f0fdf4",
+    "desc": "Head-to-head comparison of Gemini and Coinbase \u2014 fees, security, coin selection, and sign-up bonuses \u2014 to help you choose the right exchange.",
+    "date": "2026-12-12",
+    "sections": [
+      {
+        "h": "The Quick Answer",
+        "body": "Both are regulated, reputable US crypto exchanges. **Coinbase** wins on coin selection (600+) and beginner ease. **Gemini** wins on security credentials and a standout sign-up bonus: **$50 free crypto** when you trade $100."
+      },
+      {
+        "h": "Fees",
+        "body": "Neither exchange is the cheapest on fees (that's Kraken or Binance US). But both prioritize regulatory compliance and security over minimum fees \u2014 a worthwhile trade-off for US users."
+      },
+      {
+        "h": "Security",
+        "body": "Gemini has more third-party security certifications and undergoes regular independent audits. Coinbase's public listing means it faces strict SEC reporting \u2014 a different but equally meaningful layer of accountability."
+      },
+      {
+        "h": "Verdict",
+        "body": "Open both. Seriously \u2014 both are free to join, and having two accounts gives you the best of each.\n\nStart with Gemini to claim the **$50 bonus** (trade $100, get $50 free). Then open Coinbase for its wider coin selection."
+      }
+    ],
+    "affiliates": [
+      "gemini",
+      "coinbase"
+    ]
+  },
+  {
+    "slug": "finance-news-roundup-2026-12-12-081502",
+    "slug_base": "finance-news-roundup",
+    "title": "Finance News Roundup: What Happened This Week (2026-12-12)",
+    "tag": "News",
+    "emoji": "\ud83d\udcf0",
+    "bg": "#f0f9ff",
+    "desc": "The latest finance and crypto news for December 12, 2026 \u2014 markets, investing updates, and what it means for your money.",
+    "date": "2026-12-12",
+    "sections": [
+      {
+        "h": "Top Finance & Market Stories",
+        "body": "**Trump\u2019s role in Huang return draws increased scrutiny as Nvidia crisis deepens**\nNvidia\u2019s delayed quarterly filing has renewed scrutiny of President Donald Trump\u2019s role in Jensen Huang\u2019s return as CEO. <a href=\"https://www.cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html\" target=\"_blank\" rel=\"noopener noreferrer\">Read more \u2192</a>\n\n**Senate passes funding bill, averting government shutdown with hours to spare**\nThe government funding bill will extend funding at current levels through March 2027. <a href=\"https://www.cnbc.com/2026/12/11/government-shutdown-senate.html\" target=\"_blank\" rel=\"noopener noreferrer\">Read more \u2192</a>\n\n**Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider**\nMultiple companies issued notices to their employees after experiencing disruptions from an outage with their 401(k) provider, Principal Financial Group. <a href=\"https://www.cnbc.com/2026/12/11/principal-401k-outage-company-notices.html\" target=\"_blank\" rel=\"noopener noreferrer\">Read more \u2192</a>\n\n**Europe is betting on homegrown energy startups to power its AI ambitions**\nEuropean startups are raising capital for batteries, storage and synthetic fuels as AI power demand and clean-tech supply risks grow. <a href=\"https://www.cnbc.com/2026/12/12/-europe-energy-startups-ai-power-demand.html\" target=\"_blank\" rel=\"noopener noreferrer\">Read more \u2192</a>"
+      },
+      {
+        "h": "Crypto & Digital Assets",
+        "body": "**ECB considering adaptable digital euro protected by \u2018cryptoagility,\u2019 report says**\nBoard looking at architecture that allows changing the cryptography algorithms frequently and easily. <a href=\"https://cointelegraph.com/news/ecb-considering-adaptable-digital-euro-protected-by-cryptoagility-report-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound\" target=\"_blank\" rel=\"noopener noreferrer\">Read more \u2192</a>\n\n**Here\u2019s what happened in crypto today**\nNeed to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation. <a href=\"https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound\" target=\"_blank\" rel=\"noopener noreferrer\">Read more \u2192</a>\n\n**US lawmaker moves to block CFTC\u2019s prediction market framework**\nRep. Dina Titus is seeking to overturn the CFTC\u2019s entire event contracts rule, arguing that it undermines state and tribal authority over sports betting. <a href=\"https://cointelegraph.com/news/us-lawmaker-seeks-overturn-cftcs-new-prediction-market-rule?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound\" target=\"_blank\" rel=\"noopener noreferrer\">Read more \u2192</a>"
+      }
+    ],
+    "affiliates": [
+      "gemini",
+      "coinbase"
+    ]
   }
 ]
