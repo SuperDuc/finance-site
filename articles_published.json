@@ -43627,5 +43627,60 @@
       "gemini",
       "coinbase"
     ]
+  },
+  {
+    "slug": "passive-income-ideas-2026-2026-12-14-141415",
+    "slug_base": "passive-income-ideas-2026",
+    "title": "How to Build Passive Income From Scratch in 2026",
+    "tag": "Investing",
+    "emoji": "\ud83d\udcb8",
+    "bg": "#fefce8",
+    "desc": "Realistic passive income ideas for 2026 \u2014 dividend investing, crypto staking, affiliate income, and more. How much each earns and how to start.",
+    "date": "2026-12-14",
+    "sections": [
+      {
+        "h": "Dividend Investing",
+        "body": "Buy shares of dividend-paying stocks or ETFs and receive quarterly payments. A 4% dividend yield on $10,000 = $400/year \u2014 $33/month \u2014 for doing nothing after the initial purchase.\n\nBest dividend ETFs: **SCHD** (Schwab US Dividend Equity), **VYM** (Vanguard High Dividend Yield), **JEPI** (JPMorgan Equity Premium Income, ~7% yield).\n\nUse Robinhood or Fidelity to set up automatic reinvestment (DRIP) and watch compounding accelerate."
+      },
+      {
+        "h": "Crypto Staking",
+        "body": "If you're holding crypto long-term, staking is free money. You're not selling \u2014 you're putting existing holdings to work.\n\nGemini's staking feature lets you earn directly from your account. Rates vary by asset and market conditions, but passive crypto yield beats leaving coins idle."
+      },
+      {
+        "h": "Affiliate Marketing",
+        "body": "Refer people to products and earn a commission when they sign up \u2014 this is literally how this site earns money.\n\nFinancial affiliate programs pay well:\n\u2022 Crypto exchanges: $10\u2013$50 per new user\n\u2022 Robinhood: you both get a free stock\n\u2022 Credit cards: $50\u2013$200 per approval\n\nA single well-placed affiliate link in a blog post can earn for years with zero ongoing effort."
+      }
+    ],
+    "affiliates": [
+      "robinhood",
+      "gemini"
+    ]
+  },
+  {
+    "slug": "debt-avalanche-vs-snowball-2026-12-14-141415",
+    "slug_base": "debt-avalanche-vs-snowball",
+    "title": "How to Pay Off Debt Fast: Avalanche vs Snowball Explained",
+    "tag": "Debt",
+    "emoji": "\ud83d\udcb3",
+    "bg": "#fefce8",
+    "desc": "A clear comparison of the debt avalanche and snowball methods \u2014 which saves more money, which keeps you motivated, and exactly how to choose.",
+    "date": "2026-12-14",
+    "sections": [
+      {
+        "h": "The Two Methods",
+        "body": "**Debt Avalanche:** Pay minimums on all debts, throw extra money at the highest-interest debt first. Mathematically optimal \u2014 saves the most in interest.\n\n**Debt Snowball:** Pay minimums on all debts, throw extra money at the smallest balance first. Psychologically optimal \u2014 quick wins keep you motivated."
+      },
+      {
+        "h": "Which Saves More Money?",
+        "body": "The avalanche always saves more interest \u2014 sometimes significantly.\n\nExample: $20,000 across three debts (15% credit card, 8% personal loan, 4% car loan), $300 extra/month:\n\n\u2022 **Avalanche:** Debt-free in 48 months, $4,200 in interest\n\u2022 **Snowball:** Debt-free in 51 months, $5,100 in interest\n\n$900 more in your pocket with avalanche."
+      },
+      {
+        "h": "Which Method Works for YOU?",
+        "body": "The best debt payoff method is the one you actually stick with.\n\nResearch shows most people fail at debt payoff not because of a bad strategy but because they lose motivation. The snowball's quick wins combat this.\n\nIf you're disciplined: use the avalanche. If you need emotional momentum: use the snowball. Either beats minimum payments."
+      }
+    ],
+    "affiliates": [
+      "robinhood"
+    ]
   }
 ]
