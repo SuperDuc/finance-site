@@ -44700,5 +44700,84 @@
     "affiliates": [
       "gemini"
     ]
+  },
+  {
+    "slug": "dollar-cost-averaging-guide-2026-12-20-081126",
+    "slug_base": "dollar-cost-averaging-guide",
+    "title": "How Dollar Cost Averaging Removes Emotion From Investing",
+    "tag": "Investing",
+    "emoji": "\ud83d\udcc5",
+    "bg": "#eff6ff",
+    "desc": "Dollar cost averaging explained \u2014 what it is, why it works, and how to automate it for stocks, ETFs, and crypto.",
+    "date": "2026-12-20",
+    "sections": [
+      {
+        "h": "What Is Dollar Cost Averaging?",
+        "body": "DCA is the strategy used by almost every 401(k) in the country \u2014 employees contribute a fixed percentage of each paycheck automatically, regardless of market conditions.\n\nThe principle: don't try to predict the market. Just buy consistently and let time do the work."
+      },
+      {
+        "h": "Why It Works",
+        "body": "DCA works for two reasons:\n\n**1. Removes emotion.** The biggest investing mistake is panic-selling during crashes. DCA forces you to keep buying even when everything looks scary \u2014 exactly when the best deals are available.\n\n**2. Removes the need to time the market.** Even professional fund managers can't reliably time the market. DCA sidesteps the problem entirely."
+      },
+      {
+        "h": "DCA for Crypto",
+        "body": "DCA is even more valuable for crypto, where volatility is extreme. Instead of trying to buy the dip, just buy $50 of Bitcoin every week.\n\nCoinbase and Gemini both support recurring crypto purchases. Set it once and let it run.\n\nHistorically, anyone who DCA'd into Bitcoin over any 4-year period has been profitable \u2014 even if they started at a local price peak."
+      }
+    ],
+    "affiliates": [
+      "robinhood",
+      "coinbase"
+    ]
+  },
+  {
+    "slug": "high-yield-savings-account-guide-2026-12-20-081126",
+    "slug_base": "high-yield-savings-account-guide",
+    "title": "High-Yield Savings Accounts in 2026: Everything You Need to Know",
+    "tag": "Saving",
+    "emoji": "\ud83c\udfe6",
+    "bg": "#f0fdf4",
+    "desc": "How high-yield savings accounts work, how much more you'll earn vs a traditional bank, and how to open one in 10 minutes.",
+    "date": "2026-12-20",
+    "sections": [
+      {
+        "h": "The Problem: Your Bank Is Ripping You Off",
+        "body": "Here's a number that should make you angry: 0.01% APY. On $10,000, that's $1/year.\n\nHigh-yield savings accounts pay 4\u20135% APY on the same money \u2014 $400\u2013$500/year. Same FDIC insurance. Same access. You just need to log into a different app."
+      },
+      {
+        "h": "What Makes It \"High-Yield\"?",
+        "body": "High-yield savings accounts are offered by online banks \u2014 no physical branches, lower overhead. They pass those savings to customers as higher interest.\n\nHYSAs are:\n\u2022 FDIC insured up to $250,000\n\u2022 Liquid \u2014 access your money in 1\u20132 business days\n\u2022 Simple \u2014 it's just a savings account with a better rate"
+      },
+      {
+        "h": "The Math",
+        "body": "Let's say you have $15,000 in savings:\n\n\u2022 Big bank at 0.01% APY: **$1.50/year**\n\u2022 High-yield savings at 4.5% APY: **$675/year**\n\nThat's $673.50 in free money for switching accounts. Over 5 years with compound interest, the difference grows to over $3,500."
+      }
+    ],
+    "affiliates": [
+      "gemini"
+    ]
+  },
+  {
+    "slug": "finance-news-roundup-2026-12-20-081126",
+    "slug_base": "finance-news-roundup",
+    "title": "Finance News Roundup: What Happened This Week (2026-12-20)",
+    "tag": "News",
+    "emoji": "\ud83d\udcf0",
+    "bg": "#f0f9ff",
+    "desc": "The latest finance and crypto news for December 20, 2026 \u2014 markets, investing updates, and what it means for your money.",
+    "date": "2026-12-20",
+    "sections": [
+      {
+        "h": "Top Finance & Market Stories",
+        "body": "**Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron\u2019s $100 billion AI chip bet**\nAfter decades in decline, New York's Rust Belt finds itself at the center of the AI buildout. But can Micron spark a revival? <a href=\"https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html\" target=\"_blank\" rel=\"noopener noreferrer\">Read more \u2192</a>\n\n**Congress could take another crack at improving the U.S. retirement savings system via 'Secure 3.0.' Here\u2019s what may be on the table**\nCongress could revisit retirement savings in its next session, with proposals on plan access, auto-IRAs, rollovers and emergency savings, among others. <a href=\"https://www.cnbc.com/2026/12/19/secure-3-retirement-congress-2027.html\" target=\"_blank\" rel=\"noopener noreferrer\">Read more \u2192</a>\n\n**Democrats disagree on how urgently to pursue key issues like Medicare for All, CNBC survey finds**\nA recent CNBC survey shows policy gaps between voters who identify with the Democratic Socialists of America and other Democrats. <a href=\"https://www.cnbc.com/2026/12/19/democrats-medicare-for-all-priorities-cnbc-survey.html\" target=\"_blank\" rel=\"noopener noreferrer\">Read more \u2192</a>\n\n**'Avengers: Doomsday' puts CEO Josh D'Amaro's 'One Disney' strategy in focus**\nWall Street analysts say the Disney flywheel and increased engagement will fuel revenue tied to popular franchises, but ultimately content remains the engine. <a href=\"https://www.cnbc.com/2026/12/19/avengers-doomsday-disney-plus-josh-damaro.html\" target=\"_blank\" rel=\"noopener noreferrer\">Read more \u2192</a>"
+      },
+      {
+        "h": "Crypto & Digital Assets",
+        "body": "**Korean crypto investors feeling quantum anxiety as they near retirement: Report**\nInvestors 40 and above make up about 80 percent of crypto holdings in Korea. <a href=\"https://cointelegraph.com/news/korean-investors-feeling-quantum-anxiety-as-they-near-retirement-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound\" target=\"_blank\" rel=\"noopener noreferrer\">Read more \u2192</a>\n\n**Binance restricts KuCoin transactions following EU sanctions**\nThe crypto exchange warned that attempted transactions involving sanctioned entities could trigger compliance reviews and wallet restrictions. <a href=\"https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound\" target=\"_blank\" rel=\"noopener noreferrer\">Read more \u2192</a>\n\n**Here\u2019s what happened in crypto today**\nNeed to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation. <a href=\"https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound\" target=\"_blank\" rel=\"noopener noreferrer\">Read more \u2192</a>"
+      }
+    ],
+    "affiliates": [
+      "gemini",
+      "coinbase"
+    ]
   }
 ]
