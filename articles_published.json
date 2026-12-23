@@ -45419,5 +45419,62 @@
       "robinhood",
       "coinbase"
     ]
+  },
+  {
+    "slug": "passive-income-ideas-2026-2026-12-23-201014",
+    "slug_base": "passive-income-ideas-2026",
+    "title": "How to Build Passive Income From Scratch in 2026",
+    "tag": "Investing",
+    "emoji": "\ud83d\udcb8",
+    "bg": "#fefce8",
+    "desc": "Realistic passive income ideas for 2026 \u2014 dividend investing, crypto staking, affiliate income, and more. How much each earns and how to start.",
+    "date": "2026-12-23",
+    "sections": [
+      {
+        "h": "Dividend Investing",
+        "body": "Buy shares of dividend-paying stocks or ETFs and receive quarterly payments. A 4% dividend yield on $10,000 = $400/year \u2014 $33/month \u2014 for doing nothing after the initial purchase.\n\nBest dividend ETFs: **SCHD** (Schwab US Dividend Equity), **VYM** (Vanguard High Dividend Yield), **JEPI** (JPMorgan Equity Premium Income, ~7% yield).\n\nUse Robinhood or Fidelity to set up automatic reinvestment (DRIP) and watch compounding accelerate."
+      },
+      {
+        "h": "Crypto Staking",
+        "body": "If you're holding crypto long-term, staking is free money. You're not selling \u2014 you're putting existing holdings to work.\n\nGemini's staking feature lets you earn directly from your account. Rates vary by asset and market conditions, but passive crypto yield beats leaving coins idle."
+      },
+      {
+        "h": "Affiliate Marketing",
+        "body": "Refer people to products and earn a commission when they sign up \u2014 this is literally how this site earns money.\n\nFinancial affiliate programs pay well:\n\u2022 Crypto exchanges: $10\u2013$50 per new user\n\u2022 Robinhood: you both get a free stock\n\u2022 Credit cards: $50\u2013$200 per approval\n\nA single well-placed affiliate link in a blog post can earn for years with zero ongoing effort."
+      }
+    ],
+    "affiliates": [
+      "robinhood",
+      "gemini"
+    ]
+  },
+  {
+    "slug": "best-crypto-exchanges-2026-2026-12-23-201014",
+    "slug_base": "best-crypto-exchanges-2026",
+    "title": "Top Crypto Exchanges for US Users in 2026",
+    "tag": "Crypto",
+    "emoji": "\ud83c\udfc6",
+    "bg": "#fdf4ff",
+    "desc": "The top crypto exchanges for US users in 2026 \u2014 ranked by fees, security, coin selection, and sign-up bonuses.",
+    "date": "2026-12-23",
+    "sections": [
+      {
+        "h": "What to Look For",
+        "body": "The FTX collapse of 2022 proved: not all exchanges can be trusted. Stick to regulated, audited US exchanges with verifiable reserves.\n\nKey criteria: US-regulated, FDIC coverage on USD, transparent fees, no history of misusing customer funds."
+      },
+      {
+        "h": "Gemini \u2014 Best Security + Best Bonus",
+        "body": "Founded by the Winklevoss twins, Gemini operates under the strictest US regulatory framework and submits to independent security audits.\n\nThe referral bonus is uniquely generous: $50 free crypto for trading $100. One of the highest ROI sign-up offers in personal finance."
+      },
+      {
+        "h": "Strike \u2014 Best for Bitcoin",
+        "body": "For Bitcoin specifically, Strike offers the best fees via the Lightning Network. Your first $500 of Bitcoin is completely fee-free \u2014 no other major platform matches this.\n\nStrike doesn't try to be everything. It's Bitcoin-focused with the simplest interface available.\n\nBest for: Bitcoin-first investors who care most about fees."
+      }
+    ],
+    "affiliates": [
+      "gemini",
+      "coinbase",
+      "strike"
+    ]
   }
 ]
