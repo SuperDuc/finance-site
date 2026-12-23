@@ -45364,5 +45364,60 @@
       "strike",
       "robinhood"
     ]
+  },
+  {
+    "slug": "how-to-save-money-tight-budget-2026-12-23-140943",
+    "slug_base": "how-to-save-money-tight-budget",
+    "title": "Saving Money When You're Broke: Realistic Tips",
+    "tag": "Budgeting",
+    "emoji": "\u2702\ufe0f",
+    "bg": "#f0fdf4",
+    "desc": "Practical, realistic tips for saving money on a tight budget in 2026 \u2014 no extreme couponing or sacrifice required.",
+    "date": "2026-12-23",
+    "sections": [
+      {
+        "h": "The Mindset Shift",
+        "body": "Pay yourself first: set up a recurring transfer to a high-yield savings account on every payday.\n\nStart with whatever doesn't feel uncomfortable \u2014 $50, $100, $200. You'll naturally adjust your spending to match what's left. That's the entire system."
+      },
+      {
+        "h": "The Biggest Wins",
+        "body": "Finance advice obsesses over small cuts while ignoring the big levers:\n\n\u2022 Negotiate rent at renewal: save $100\u2013$300/month\n\u2022 Refinance loans at better rates: save $200\u2013$500/month\n\u2022 Switch to a cheaper cell plan: save $30\u2013$80/month\n\u2022 Cut 2 streaming services: save $20\u2013$40/month\n\nThese five moves can free up $500+/month without feeling deprived."
+      },
+      {
+        "h": "Where to Put What You Save",
+        "body": "The savings order that maximizes your money:\n\n1. **Emergency fund** (3 months of expenses in a HYSA at 4\u20135% APY)\n2. **401(k) match** (always get the full employer match \u2014 it's free money)\n3. **Roth IRA** (tax-free growth, up to $7,000/year in 2026)\n4. **HYSA** for goals under 5 years\n5. **Taxable brokerage** for long-term beyond IRA limits"
+      }
+    ],
+    "affiliates": [
+      "robinhood"
+    ]
+  },
+  {
+    "slug": "dollar-cost-averaging-guide-2026-12-23-140943",
+    "slug_base": "dollar-cost-averaging-guide",
+    "title": "Dollar Cost Averaging: The Strategy That Works While You Sleep",
+    "tag": "Investing",
+    "emoji": "\ud83d\udcc5",
+    "bg": "#eff6ff",
+    "desc": "Dollar cost averaging explained \u2014 what it is, why it works, and how to automate it for stocks, ETFs, and crypto.",
+    "date": "2026-12-23",
+    "sections": [
+      {
+        "h": "What Is Dollar Cost Averaging?",
+        "body": "DCA is the strategy used by almost every 401(k) in the country \u2014 employees contribute a fixed percentage of each paycheck automatically, regardless of market conditions.\n\nThe principle: don't try to predict the market. Just buy consistently and let time do the work."
+      },
+      {
+        "h": "Why It Works",
+        "body": "DCA works for two reasons:\n\n**1. Removes emotion.** The biggest investing mistake is panic-selling during crashes. DCA forces you to keep buying even when everything looks scary \u2014 exactly when the best deals are available.\n\n**2. Removes the need to time the market.** Even professional fund managers can't reliably time the market. DCA sidesteps the problem entirely."
+      },
+      {
+        "h": "DCA for Crypto",
+        "body": "Crypto DCA example: $100/week into Bitcoin starting January 2022 (near the peak). By 2025, that investor had a significant profit despite starting at what felt like the worst possible time.\n\nConsistency beats timing. Use Coinbase to set up automatic weekly crypto buys and stop agonizing over price."
+      }
+    ],
+    "affiliates": [
+      "robinhood",
+      "coinbase"
+    ]
   }
 ]
