@@ -47104,5 +47104,65 @@
       "strike",
       "robinhood"
     ]
+  },
+  {
+    "slug": "dollar-cost-averaging-guide-2027-01-01-140959",
+    "slug_base": "dollar-cost-averaging-guide",
+    "title": "How Dollar Cost Averaging Removes Emotion From Investing",
+    "tag": "Investing",
+    "emoji": "\ud83d\udcc5",
+    "bg": "#eff6ff",
+    "desc": "Dollar cost averaging explained \u2014 what it is, why it works, and how to automate it for stocks, ETFs, and crypto.",
+    "date": "2027-01-01",
+    "sections": [
+      {
+        "h": "What Is Dollar Cost Averaging?",
+        "body": "Dollar cost averaging (DCA) means investing a fixed dollar amount on a regular schedule \u2014 weekly, biweekly, or monthly \u2014 regardless of what the market is doing.\n\nWhen prices are low, your fixed amount buys more shares. When prices are high, it buys fewer. Over time, this smooths out your average purchase cost."
+      },
+      {
+        "h": "Why It Works",
+        "body": "The biggest enemy of investment returns is the investor's own behavior \u2014 buying in excitement, selling in fear. DCA prevents this by automating the buying process.\n\nHistorically, someone who invested $200/month in the S&P 500 for 30 years would have significantly more money than someone who tried to time perfect entry points."
+      },
+      {
+        "h": "DCA for Crypto",
+        "body": "Crypto DCA example: $100/week into Bitcoin starting January 2022 (near the peak). By 2025, that investor had a significant profit despite starting at what felt like the worst possible time.\n\nConsistency beats timing. Use Coinbase to set up automatic weekly crypto buys and stop agonizing over price."
+      }
+    ],
+    "affiliates": [
+      "robinhood",
+      "coinbase"
+    ]
+  },
+  {
+    "slug": "gemini-vs-coinbase-2026-2027-01-01-140959",
+    "slug_base": "gemini-vs-coinbase-2026",
+    "title": "Gemini or Coinbase? Here's Which One to Choose",
+    "tag": "Crypto",
+    "emoji": "\u2696\ufe0f",
+    "bg": "#f0fdf4",
+    "desc": "Head-to-head comparison of Gemini and Coinbase \u2014 fees, security, coin selection, and sign-up bonuses \u2014 to help you choose the right exchange.",
+    "date": "2027-01-01",
+    "sections": [
+      {
+        "h": "The Quick Answer",
+        "body": "Both exchanges are legitimate and safe. Coinbase is better for wider coin selection; Gemini is better for security and the most generous welcome bonus in crypto."
+      },
+      {
+        "h": "Fees",
+        "body": "Coinbase charges 1.49%\u20132.99% on standard purchases. Gemini charges similar spreads. Both offer lower-fee 'Pro' modes for experienced users.\n\nFor everyday buying, fees are comparable. Gemini's $50 welcome bonus effectively cancels months of fees."
+      },
+      {
+        "h": "Security",
+        "body": "Gemini has more third-party security certifications and undergoes regular independent audits. Coinbase's public listing means it faces strict SEC reporting \u2014 a different but equally meaningful layer of accountability."
+      },
+      {
+        "h": "Verdict",
+        "body": "Open both. Seriously \u2014 both are free to join, and having two accounts gives you the best of each.\n\nStart with Gemini to claim the **$50 bonus** (trade $100, get $50 free). Then open Coinbase for its wider coin selection."
+      }
+    ],
+    "affiliates": [
+      "gemini",
+      "coinbase"
+    ]
   }
 ]
